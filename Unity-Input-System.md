@@ -1,5 +1,5 @@
 ### Unity Input System
-======================
+----------------------
 ##Unity Input
 ------
 +Unity는 사용자의 입력을 받기 위한 시스템으로 Input Manager / Input System을 지원한다
